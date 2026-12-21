@@ -6,7 +6,7 @@
 
 | # | 项目 | 竞赛 | 类型 | 指标 | 结果 |
 |:--:|------|------|------|------|------|
-| 1 | [Name That LLM](kaggle_series/name_that_llm/) | name-that-llm | 18 类文本归因 | Balanced Accuracy | 自建基线 **0.2993** / 复现公开方案 **0.754**（top 3.9%，10367 队） |
+| 1 | [Name That LLM](kaggle_series/name_that_llm/) | name-that-llm | 18 类文本归因 | Balanced Accuracy | 自建基线 **0.2993** / 复现公开方案 **0.755**（top 2.6%，10650 队） |
 | 2 | [量子电路编译](kaggle_series/qcc_quantum/) | google-verifiable-quantum-circuit-compilation | 量子电路优化（Code Comp） | 成本型指标（越低越好） | 公开方案复现 **33.63202**（top 4.3%，4713 队） |
 | 3 | [S6E6 Stellar Classification](kaggle_series/playground_s6e6_stellar/) | Playground S6E6 | 3 分类 | Balanced Accuracy | **Top 8.34%**（#235/2817） |
 | — | House Prices | Getting Started | 回归 | RMSLE | 已放弃 |
@@ -34,7 +34,7 @@ kaggle_series/
 | 日期 | 竞赛 | Public | 排名 |
 |------|------|:--:|:--:|
 | 2026-06-30 | S6E6 Stellar Classification | 0.97054 | **#235/2817（Top 8.34%）** |
-| 2026-12-19 | name-that-llm | **0.754** | top 3.9%（10367 队） |
+| 2026-12-21 | name-that-llm | **0.755** | top 2.6%（10650 队） |
 | 2026-12-11 | 量子电路编译 | **33.63202** | top 4.3%（4713 队） |
 
 ## 技术栈
