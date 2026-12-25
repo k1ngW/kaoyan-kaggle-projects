@@ -4,14 +4,15 @@
 |---|---|
 | 竞赛 | [google-verifiable-quantum-circuit-compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation)（Featured，$150k） |
 | 任务 | 提交可验证的量子电路，压缩三个子任务（invsqrt / dqi / dfthcsos）的代价 |
-| 指标 | Google Quantum AI Metric（成本型，**越低越好**；含私有随机 salt） |
-| 数据 | 三个任务的样例与官方 verifier（`kickmix.so` + `verifiers/`），submission.zip 约 150 MB |
+| 指标 | Google Quantum AI Metric（**越高越好**；含私有随机 salt） |
+| 数据 | 三个任务的样例与官方 verifier（`kickmix.so` + `verifiers/`），submission.zip 可达 ~120 MB |
 
 ## 我的成绩
 
 | 提交 | 分数 | 说明 |
 |---|---|---|
-| 复现公开方案（两版） | 33.62285 / **33.63202** | 约第 201 / 4713 队（top 4.3%） |
+| 复现公开方案（两版） | 33.62285 / **33.63202** | 当时排 1765 / 5385（top 32.8%） |
+| **后续：追到公开前沿（33.795 → 33.94667）** | **33.94667** | 第 858 / 5664 队（top 15.2%） |
 | **自做实验：按任务择优合并** | 33.63195 | 见下 |
 
 ## 我做的事：按任务择优合并（merge experiment）

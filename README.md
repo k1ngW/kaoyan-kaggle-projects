@@ -7,7 +7,7 @@
 | # | 项目 | 竞赛 | 类型 | 指标 | 结果 |
 |:--:|------|------|------|------|------|
 | 1 | [Name That LLM](kaggle_series/name_that_llm/) | name-that-llm | 18 类文本归因 | Balanced Accuracy | 自建基线 **0.2993** / 复现公开方案 **0.768**（top 5.9%，11418 队） |
-| 2 | [量子电路编译](kaggle_series/qcc_quantum/) | google-verifiable-quantum-circuit-compilation | 量子电路优化（Code Comp） | 成本型指标（越低越好） | 公开方案复现 **33.63202**（top 4.3%，4713 队） |
+| 2 | [量子电路编译](kaggle_series/qcc_quantum/) | google-verifiable-quantum-circuit-compilation | 量子电路优化（Code Comp） | 指标越高越好 | 公开方案复现 **33.94667**（top 15.2%，5664 队） |
 | 3 | [S6E6 Stellar Classification](kaggle_series/playground_s6e6_stellar/) | Playground S6E6 | 3 分类 | Balanced Accuracy | **Top 8.34%**（#235/2817） |
 | — | House Prices | Getting Started | 回归 | RMSLE | 已放弃 |
 
@@ -17,7 +17,7 @@
 kaggle_series/
 ├── name_that_llm/          # 18 类 LLM 作者识别（0.744）
 │   └── README.md           # 方法、结果、迭代拆解链接
-├── qcc_quantum/            # 量子电路编译（33.63202）
+├── qcc_quantum/            # 量子电路编译（33.94667）
 │   └── README.md           # 方法、按任务择优合并实验、反直觉发现
 └── playground_s6e6_stellar/  # S6E6（Top 8.34%）
     ├── optimize_v*.py        # 多版本迭代
@@ -35,7 +35,7 @@ kaggle_series/
 |------|------|:--:|:--:|
 | 2026-06-30 | S6E6 Stellar Classification | 0.97054 | **#235/2817（Top 8.34%）** |
 | 2026-12-25 | name-that-llm | **0.768** | top 5.9%（11418 队） |
-| 2026-12-11 | 量子电路编译 | **33.63202** | top 4.3%（4713 队） |
+| 2026-12-26 | 量子电路编译 | **33.94667** | top 15.2%（5664 队） |
 
 ## 技术栈
 
